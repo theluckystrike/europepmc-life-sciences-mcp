@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.theluckystrike/europepmc-life-sciences-mcp",
+  "title": "Europe PMC Life Sciences MCP",
+  "description": "Search Europe PMC life sciences literature, article details, citations, references, and research grants.",
+  "version": "1.0.0",
+  "repository": {
+    "url": "https://github.com/theluckystrike/europepmc-life-sciences-mcp",
+    "source": "github"
+  },
+  "websiteUrl": "https://www.mcpstamp.com/free-servers/europepmc-life-sciences-mcp/",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://europepmc-life-sciences-mcp.lipmichal.workers.dev/mcp"
+    }
+  ]
+}

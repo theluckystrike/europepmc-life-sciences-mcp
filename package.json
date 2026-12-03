@@ -1,0 +1,55 @@
+{
+  "name": "europepmc-life-sciences-mcp",
+  "version": "1.0.0",
+  "description": "Search Europe PMC biomedical and life sciences literature, article details, citations, references, and research grants over MCP.",
+  "type": "module",
+  "license": "MIT",
+  "author": "theluckystrike",
+  "mcpName": "io.github.theluckystrike/europepmc-life-sciences-mcp",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/theluckystrike/europepmc-life-sciences-mcp"
+  },
+  "homepage": "https://www.mcpstamp.com/free-servers/europepmc-life-sciences-mcp/",
+  "bin": {
+    "europepmc-life-sciences-mcp": "dist/stdio.js"
+  },
+  "main": "dist/stdio.js",
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "npm run build && vitest run",
+    "start": "node dist/stdio.js",
+    "deploy": "wrangler deploy --config wrangler.toml",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.25.0",
+    "zod": "^3.25.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.6.0",
+    "vitest": "^3.2.0"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "europepmc",
+    "ebi",
+    "biomedical",
+    "life-sciences",
+    "citations",
+    "grants",
+    "literature",
+    "cloudflare-workers"
+  ]
+}
